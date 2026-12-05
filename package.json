@@ -1,0 +1,26 @@
+{  
+  "name": "handball-live-score-sportmicro-center",  
+  "version": "1.0.0",  
+  "private": true,  
+  "scripts": {  
+    "dev": "next dev",  
+    "build": "next build",  
+    "start": "next start",  
+    "test": "jest"  
+  },  
+  "dependencies": {  
+    "next": "latest",  
+    "react": "latest",  
+    "react-dom": "latest",  
+    "axios": "^0.21.1",  
+    "tailwindcss": "latest"  
+  },  
+  "devDependencies": {  
+    "@types/jest": "latest",  
+    "@types/react": "latest",  
+    "@types/react-dom": "latest",  
+    "jest": "latest",  
+    "ts-jest": "latest",  
+    "typescript": "latest"  
+  }  
+}
